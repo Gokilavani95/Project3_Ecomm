@@ -1,0 +1,6 @@
+BASE_URL = "https://www.saucedemo.com/"
+#BROWSER = "chrome"
+#BROWSER = "edge"
+BROWSER = "firefox"
+USERNAME = "standard_user"
+PASSWORD = "secret_sauce"
